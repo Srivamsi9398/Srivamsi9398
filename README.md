@@ -9,6 +9,15 @@ My one rule: **every project ends with a number.** Here are some of them.
 
 <br>
 
+## 🚀 Featured projects
+
+| Project | The number | Stack |
+| :-- | :-- | :-- |
+| **[agentic-rag-mcp](https://github.com/Srivamsi9398/agentic-rag-mcp)** — LangGraph multi-agent RAG over MCP tools, with a read-only SQL agent and a grounding verifier | Recall@1 **55% → 86%** with hybrid search + cross-encoder re-ranking (2,000 labelled questions, 30K chunks) | LangGraph · MCP · FAISS · BM25 · Claude API · FastAPI |
+| **[fraud-mlops-pipeline](https://github.com/Srivamsi9398/fraud-mlops-pipeline)** — XGBoost fraud model with an MLflow registry, promotion gate and automated retraining | PR-AUC **0.30 → 0.89** after a performance-decay trigger caught fraud drift that PSI missed | XGBoost · MLflow · FastAPI · Docker · GitHub Actions |
+
+<br>
+
 ## 📊 Results
 
 | Outcome | Project | What it took |
@@ -23,7 +32,7 @@ My one rule: **every project ends with a number.** Here are some of them.
 
 ## 🔧 Currently building
 
-- **[etl-pipeline-python](https://github.com/Srivamsi9398/etl-pipeline-python)** — a production-shaped ETL pipeline: live USGS API → Pandas → SQLite with incremental upserts, structured logging, offline fallback, and a full test suite. *Not a notebook — structured, logged, and tested the way I'd ship it.*
+- **[etl-pipeline-python](https://github.com/Srivamsi9398/etl-pipeline-python)** — a production-shaped ETL pipeline: live Open-Meteo API → Pandas → SQLite with incremental upserts, structured logging, offline fallback, and a full test suite. *Not a notebook — structured, logged, and tested the way I'd ship it.*
 - **Portfolio site** — a metrics-forward personal site (in this profile's repos).
 - **SQL portfolio** — interview-grade query problems with explained solutions. *In progress.*
 
