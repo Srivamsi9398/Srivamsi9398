@@ -40,12 +40,12 @@ My one rule: **every project ends with a number.** Here are some of them.
 
 ## 💼 Experience
 
-**Data Scientist** — Capital One *(Contract)* · `Mar 2025 – Present` · Remote
+**Data Scientist** — Capital One · `Mar 2025 – Present` · Remote
 > Analyze financial transaction data to surface spending and income patterns for
 > classification use cases. Clean and standardize merchant and transaction
 > descriptions to lift data quality and model reliability.
 
-**System Engineer** — Infosys · `May 2022 – Jun 2024` · Hyderabad, India
+**ML Engineer** — Infosys · `Feb 2022 – Jun 2024` · Hyderabad, India
 > Built an end-to-end machine learning system for retail demand forecasting and
 > inventory optimization. Delivered production data systems used by downstream
 > teams. *(Started as a System Engineer Trainee — Core Java & SQL.)*
