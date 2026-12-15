@@ -14,6 +14,7 @@ My one rule: **every project ends with a number.** Here are some of them.
 | Project | The number | Stack |
 | :-- | :-- | :-- |
 | **[agentic-rag-mcp](https://github.com/Srivamsi9398/agentic-rag-mcp)** — LangGraph multi-agent RAG over MCP tools, with a read-only SQL agent and a grounding verifier | Recall@1 **55% → 86%** with hybrid search + cross-encoder re-ranking (2,000 labelled questions, 30K chunks) | LangGraph · MCP · FAISS · BM25 · Claude API · FastAPI |
+| **[llm-support-assistant-lora](https://github.com/Srivamsi9398/llm-support-assistant-lora)** — LoRA vs full fine-tuning of a 360M LLM to classify intent and draft support replies, with an eval harness and regression gates | Intent accuracy **0% → 98.1%**; LoRA matched full fine-tuning with 42% of the memory and a 42× smaller artifact | PyTorch · Hugging Face · PEFT/LoRA · MPS |
 | **[fraud-mlops-pipeline](https://github.com/Srivamsi9398/fraud-mlops-pipeline)** — XGBoost fraud model with an MLflow registry, promotion gate and automated retraining | PR-AUC **0.30 → 0.89** after a performance-decay trigger caught fraud drift that PSI missed | XGBoost · MLflow · FastAPI · Docker · GitHub Actions |
 
 <br>
